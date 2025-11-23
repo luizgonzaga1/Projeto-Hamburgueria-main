@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Pagamento • PIX</title>
+
+<style>
+  :root {
+    --bg: #eef3f0;
+    --card: #ffffff;
+    --accent: #06b660;
+    --muted: #2b2b2b;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    font-family: Inter, Arial, sans-serif;
+    color: var(--muted);
+
+    /* ❤️ ESSA LINHA ELIMINA O ESPAÇO VAZIO */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+  }
+
+  .card {
+    background: var(--card);
+    border-radius: 14px;
+    padding: 18px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+    text-align: center;
+  }
+
+  h1 {
+    margin: 6px 0;
+    font-size: 22px;
+  }
+
+  .total {
+    font-weight: 700;
+    margin-bottom: 14px;
+    color: var(--accent);
+  }
+
+  .qr-box {
+    background: white;
+    border-radius: 12px;
+    padding: 12px;
+    display: flex;
+    justify-content: center;
+  }
+
+  #qrImage {
+    width: 240px;
+    height: 240px;
+  }
+
+  .label {
+    margin-top: 14px;
+    text-align: left;
+    font-size: 14px;
+    color: #7b8a80;
+  }
+
+  textarea {
+    width: 100%;
+    height: 86px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin-top: 6px;
+    font-size: 14px;
+  }
+
+  .btn {
+    width: 100%;
+    padding: 16px;
+    border-radius: 10px;
+    background: var(--accent);
+    border: none;
+    color: white;
+    font-weight: 700;
+    margin-top: 14px;
+    font-size: 15px;
+  }
+
+  .hint {
+    font-size: 13px;
+    color: #7b8a80;
+    margin-top: 12px;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Pague com PIX</h1>
+    <div class="total">Total: R$ <span id="valor">0.00</span></div>
+
+    <div class="qr-box">
+      <img id="qrImage" alt="QR Code PIX" src=""/>
+    </div>
+
+    <div class="label">Código copia e cola</div>
+
+    <textarea id="copyPaste" readonly></textarea>
+
+    <button class="btn" onclick="copiarCodigo()">Copiar código PIX</button>
+
+    <div class="hint">Use o app do banco para escanear ou cole o código manualmente.</div>
+</div>
+
+<script>
+  const qr = localStorage.getItem("qrCodeBase64");
+  const copia = localStorage.getItem("copiaCola");
+  const valor = localStorage.getItem("valorPedido") || "0.00";
+
+  document.getElementById("valor").textContent = parseFloat(valor).toFixed(2);
+
+  if (!qr || !copia) {
+    document.querySelector('.card').innerHTML =
+      "<h1>Pagamento indisponível</h1><p style='color:#7b8a80'>Dados não encontrados.</p>";
+  } else {
+    document.getElementById("qrImage").src = qr;
+    document.getElementById("copyPaste").value = copia;
+  }
+
+  function copiarCodigo() {
+    navigator.clipboard.writeText(document.getElementById("copyPaste").value)
+      .then(() => alert("Código PIX copiado!"));
+  }
+</script>
+
+</body>
+</html>

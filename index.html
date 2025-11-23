@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css"/>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<!--META TAG DE OG-->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Cavaleiros Burguer" />
+<meta property="og:image" content="https://projeto-hamburgueria-chi.vercel.app/assets/hamb-1.png" />
+<meta property="og:description" content="O melhor hamburguer caseiro da cidade" />
+<meta property="og:site_name" content="Cavaleiros Burguer" />
+
+<link rel="stylesheet" href="./styles/output.css">
+
+<title>Burg grau - A hamburgueria do momento</title>
+</head>
+<body>
+
+<!--header-->
+<header class="w-full h-[420px] bg-zinc-900 bg-home bg-cover bg-center">
+<div class="w-full h-full flex flex-col justify-center items-center">
+<img
+src="assets/Imagem do WhatsApp de 2025-11-16 à(s) 02.09.53_153d9ede.jpg"
+alt="Logo CavaleirosBurg"
+class="w-32 h-32 rounded-full shadow-lg hover:scale-110 duration-200"
+/>
+<h1 class="text-4xl mt-4 mb-2 font-bold text-white">
+Burguer grau
+</h1>
+
+<span class="text-white font-medium"> João pessoa - PB</span>
+
+<div class="bg-green-600 px-4 py-1 rounded-lg mt-5" id="date-span">
+<span class="text-white font-medium">Sex á Dom - 17:00 as 00:30</span>
+</div>
+</div>
+</header>
+<!--fim-do-header-->
+
+<h2 class="text-2xl md:text-3xl font-bold text-center mt-9 mb-6">
+Conheça nosso menu
+</h2>
+
+<!--Inicio Menu-->
+<div id="menu">
+
+<main class="grid grid-cols-1 md:grid-cols-2 gap-7 md:gap-10 mx-auto max-w-7xl px-2 mb-16">
+
+<!--Produto Item-->
+<div class="flex gap-2">
+<img
+src="assets/SnapInsta.to_527322598_18062194076352235_3110334728188640649_n.jpg"
+alt="Hamburgues "
+class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"
+/>
+
+<div>
+<p class="font-bold">THE DRIP</p>
+<p class="font-sm">Dois burgers de respeito, cheddar derretendo sem dó, cream cheese no topo e finalizado com cebolinha 💚
+É aquele tipo de lanche que escorre, derrete e destrói a fome.
+</p>
+
+<div class="flex items-center gap-2 justify-between mt-3">
+<p class="font-bold text-lg ">R$26.90</p>
+<button 
+class="bg-gray-900 px-5 rounded add-to-cart-btn"
+data-name="THE DRIP"
+data-price="26.90">
+<i 
+class="fa fa-cart-plus text-lg text-white"></i>
+</button>
+
+</div>
+</div>
+
+</div>
+<!--Fim Produto Item-->
+
+<!--Produto Item-->
+<div class="flex gap-2">
+<img
+src="assets/SnapInsta.to_477157303_18045111143352235_2948456665881619117_n.jpg"
+alt="Hamburgues "
+class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"
+/>
+
+<div>
+<p class="font-bold">Tennessee Double</p>
+<p class="font-sm">macio, levemente adocicado e selado na manteiga — que abraça uma camada fresca de alface e tomate, trazendo o equilíbrio perfeito entre o defumado, o cremoso e a crocância da salada. Simples, direto e absolutamente irresistível!
+</p>
+
+<div class="flex items-center gap-2 justify-between mt-3">
+<p class="font-bold text-lg ">R$21.90</p>
+<button 
+class="bg-gray-900 px-5 rounded add-to-cart-btn"
+data-name="Tennessee Double"
+data-price="21.90">
+<i class="fa fa-cart-plus text-lg text-white"></i>
+</button>
+</div>
+</div>
+
+</div>
+<!--Fim Produto Item-->
+
+<!--Produto Item-->
+<div class="flex gap-2">
+<img
+src="assets/SaveClip.App_541283604_18065680979352235_1779863957581558691_n.jpg"
+alt="Hamburgues "
+class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"
+/>
+
+<div>
+<p class="font-bold">Nordestino 1.0</p>
+<p class="font-sm">duas carnes suculentas, 4 fatias de cheddar derretendo, charque desfiado e cebolinho fresquinho. Tudo isso abraçado pelo nosso olho da casa.
+</p>
+
+<div class="flex items-center gap-2 justify-between mt-3">
+<p class="font-bold text-lg ">R$24.90</p>
+<button 
+class="bg-gray-900 px-5 rounded add-to-cart-btn"
+data-name="Nordestino 1.0"
+data-price="24.90">
+<i class="fa fa-cart-plus text-lg text-white"></i>
+</button>
+</div>
+</div>
+
+</div>
+<!--Fim Produto Item-->
+
+<!--Produto Item-->
+<div class="flex gap-2">
+<img
+src="assets/SnapInsta.to_442157423_1102101584200671_2237191567004944928_n.jpg"
+alt="Hamburgues "
+class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"
+/>
+
+<div>
+<p class="font-bold">
+HÓROS BURGUER</p>
+<p class="font-sm">queijo cheddar derretido e queijo coalho grelhado, tudo complementado por uma refrescante salada. Uma explosão de sabores e texturas, onde o doce do brioche se encontra.
+
+<div class="flex items-center gap-2 justify-between mt-3">
+<p class="font-bold text-lg ">R$23.90</p>
+<button 
+class="bg-gray-900 px-5 rounded add-to-cart-btn"
+data-name="
+HÓROS BURGUER"
+data-price="23.90">
+<i class="fa fa-cart-plus text-lg text-white"></i>
+</button>
+</div>
+</div>
+
+</div>
+<!--Fim Produto Item-->
+
+<!--Produto Item-->
+<div class="flex gap-2">
+<img
+src="assets/SnapInsta.to_449473843_1805999186556149_5955680315038327179_n.jpg"
+alt="Hamburgues "
+class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"
+/>
+
+<div>
+<p class="font-bold">Cream cheese</p>
+<p class="font-sm">Explore a essência da indulgência com nosso Hambúrguer Cream Cheese! 🍔✨ O equilíbrio perfeito de texturas e sabores.
+</p>
+
+<div class="flex items-center gap-2 justify-between mt-3">
+<p class="font-bold text-lg ">R$16.90</p>
+<button 
+class="bg-gray-900 px-5 rounded add-to-cart-btn"
+data-name="Cream cheese"
+data-price="16.90">
+<i class="fa fa-cart-plus text-lg text-white"></i>
+</button>
+</div>
+</div>
+
+</div>
+<!--Fim Produto Item-->
+
+<!--Produto Item-->
+<div class="flex gap-2">
+<img
+src="assets/SnapInsta.to_439592910_937420121093583_7725924915713214116_n.jpg"
+alt="Hamburgues "
+class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"
+/>
+
+<div>
+<p class="font-bold">ONION burguer</p>
+<p class="font-sm">coberto com queijo derretido e uma camada crocante de cebola empanada, abraçado por um pão brioche macio, é a definição de tentação.
+</p>
+
+<div class="flex items-center gap-2 justify-between mt-3">
+<p class="font-bold text-lg ">R$17.90</p>
+<button 
+class="bg-gray-900 px-5 rounded add-to-cart-btn"
+data-name="ONION burguer"
+data-price="17.90">
+<i class="fa fa-cart-plus text-lg text-white"></i>
+</button>
+</div>
+</div>
+
+</div>
+<!--Fim Produto Item-->
+
+<!--Produto Item-->
+<div class="flex gap-2">
+<img
+src="assets/SnapInsta.to_446967587_1165229887952844_8220412340424611256_n.jpg"
+alt="Hamburgues "
+class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"
+/>
+
+<div>
+<p class="font-bold">Combo Smash Burger</p>
+<p class="font-sm">Nada melhor do que um smash burger suculento, acompanhado de batatas fritas crocantes e um guaraná gelado.
+</p>
+
+<div class="flex items-center gap-2 justify-between mt-3">
+<p class="font-bold text-lg ">R$21.99</p>
+<button 
+class="bg-gray-900 px-5 rounded add-to-cart-btn"
+data-name="Combo Smash Burger"
+data-price="28.90">
+<i class="fa fa-cart-plus text-lg text-white"></i>
+</button>
+</div>
+</div>
+
+</div>
+<!--Fim Produto Item-->
+
+
+
+            <!--Produto Item-->
+            <div class="flex gap-2">
+                <img
+                    src="assets/SnapInsta.to_451054111_2164128083949845_8952884411955201939_n.jpg"
+                    alt="Hamburgues "
+                    class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"
+                />
+
+                <div>
+                    <p class="font-bold">Chesse coalho + batata + coca lata</p>
+                    <p class="font-sm">pão brioche macio, uma carne suculenta de 130g, queijo cheddar derretido e queijo coalho grelhado, com uma salada fresca para completar. .
+</p>
+
+                    <div class="flex items-center gap-2 justify-between mt-3">
+                        <p class="font-bold text-lg ">R$26.50</p>
+                        <button 
+                            class="bg-gray-900 px-5 rounded add-to-cart-btn"
+                            data-name="THE DRIP"
+                            data-price="26.50">
+                            <i class="fa fa-cart-plus text-lg text-white"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+            <!--Fim Produto Item-->
+
+
+
+
+
+            <!--Produto Item-->
+            <div class="flex gap-2">
+                <img
+                    src="assets/SnapInsta.to_450386880_1165914398068397_3068459510823826733_n.jpg"
+                    alt="Hamburgues "
+                    class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"
+                />
+
+                <div>
+                    <p class="font-bold">Combo de cheese bacon</p>
+                    <p class="font-sm">um hamburgue cheese bacon de respeito, cheddar derretendo + uma coca gelada + uma porção de fritas.
+</p>
+
+                    <div class="flex items-center gap-2 justify-between mt-3">
+                        <p class="font-bold text-lg ">R$26.90</p>
+                        <button 
+                            class="bg-gray-900 px-5 rounded add-to-cart-btn"
+                            data-name="Combo de cheese bacon"
+                            data-price="26.90">
+                            <i class="fa fa-cart-plus text-lg text-white"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+            <!--Fim Produto Item-->
+
+            <!--Produto Item-->
+            <div class="flex gap-2">
+                <img
+                    src="assets/SnapInsta.to_436945337_805154371519398_1966642950587421573_n.jpg"
+                    alt="Cheese Bacon Burger"
+                    class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"
+                />
+
+                <div>
+                    <p class="font-bold">Cheese Bacon Burger</p>
+                    <p class="font-sm"> Com carne grelhada suculenta, queijo cheddar derretido, bacon crocante e maionese secreta da casa.</p>
+
+                    <div class="flex items-center gap-2 justify-between mt-3">
+                        <p class="font-bold text-lg ">R$21.90</p>
+                        <button 
+                            class="bg-gray-900 px-5 rounded add-to-cart-btn"
+                            data-name="Hyoga Duplo"
+                            data-price="21.90">
+                            <i class="fa fa-cart-plus text-lg text-white"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+            <!--Fim Produto Item-->
+
+
+            <!--Produto Item-->
+            <div class="flex gap-2">
+                <img
+                    src="assets/SaveClip.App_565310630_18070706591352235_2383751484414714382_n.jpg"
+                    alt="MISTO DO CHEF"
+                    class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"
+                />
+
+                <div>
+                    <p class="font-bold">MISTO DO CHEF</p>
+                    <p class="font-sm">E o melhor: vem com batata crocante + refri gelado + KitKat de brinde!</p>
+
+                    <div class="flex items-center gap-2 justify-between mt-3">
+                        <p class="font-bold text-lg ">R$16.90</p>
+                        <button 
+                            class="bg-gray-900 px-5 rounded add-to-cart-btn"
+                            data-name="Shun Salad"
+                            data-price="16.90">
+                            <i class="fa fa-cart-plus text-lg text-white"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+            <!--Fim Produto Item-->
+
+
+            <!--Produto Item-->
+            <div class="flex gap-2">
+                <img
+                    src= "assets/SnapInsta.to_505162245_18057423440352235_39564389932678521_n.jpg"
+                    alt="Vulcano burg"
+                    class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"
+                />
+
+                <div>
+                    <p class="font-bold">Vulcano burg</p>
+                    <p class="font-sm">Nosso novo hambúrguer traz duas carnes suculentas de 130g cada, grelhadas no ponto perfeito, com cheddar derretido escorrendo em cada camada.</p>
+
+                    <div class="flex items-center gap-2 justify-between mt-3">
+                        <p class="font-bold text-lg ">R$19.90</p>
+                        <button 
+                            class="bg-gray-900 px-5 rounded add-to-cart-btn"
+                            data-name="Shiryu Burguer"
+                            data-price="19.90">
+                            <i class="fa fa-cart-plus text-lg text-white"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+            <!--Fim Produto Item-->
+            
+        </main>
+
+
+
+<div class="mx-auto max-w-7xl px-2 my-2">
+            <h2 class="font-bold text-3xl">
+                Promoção do dia
+            </h2>
+        </div>
+
+        <!--Grid PROMO-->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-7 md:gap-10 mx-auto max-w-7xl px-2 mb-16" id="menu">
+        
+        
+
+            
+
+                <!--PROMO Item-->
+        <div class="flex gap-2 w-full">
+            <img
+                src="assets/SnapInsta.to_271450826_1108538346574808_6298204345536458865_n.jpg"
+                alt="Combo MaxBurger"
+                class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"
+            />
+
+            <div class="w-full">
+                <p class="font-bold">Combo MaxBurger</p>
+                <p class="font-sm">O Combo MaxBurger traz dois hambúrgueres suculentos acompanhados de uma Guaraná bem gelada. É sabor de verdade por um preço que cabe no bolso — mais barato e muito mais completo. Aproveite e experimente hoje mesmo.</p>
+
+                <div class="flex items-center gap-2 justify-between mt-3">
+                    <p class="font-bold text-lg ">R$35.90</p>
+                    <button 
+                        class="bg-gray-900 px-5 rounded add-to-cart-btn"
+                        data-name="combo Max"
+                        data-price="35.90">
+                        <i class="fa fa-cart-plus text-lg text-white"></i>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+        <!--Fim bebida Item-->
+
+        </div>
+        <!--Fim Grid copmbos-->
+
+
+
+
+
+
+
+
+        <div class="mx-auto max-w-7xl px-2 my-2">
+            <h2 class="font-bold text-3xl">
+                Bebidas
+            </h2>
+        </div>
+
+        <!--Grid Bebidas-->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-7 md:gap-10 mx-auto max-w-7xl px-2 mb-16" id="menu">
+        
+        <!--Bebida Item-->
+        <div class="flex gap-2 w-full">
+            <img
+                src="assets/cocaaa 12.jpg"
+                alt="Coca Lata"
+                class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"
+            />
+
+            <div class="w-full">
+                <p class="font-bold">Coca Lata</p>
+
+                <div class="flex items-center gap-2 justify-between mt-3">
+                    <p class="font-bold text-lg ">R$6.50</p>
+                    <button 
+                        class="bg-gray-900 px-5 rounded add-to-cart-btn"
+                        data-name="Coca Lata"
+                        data-price="6.50">
+                        <i class="fa fa-cart-plus text-lg text-white"></i>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+        <!--Fim bebida Item-->
+
+
+
+                 <!--Bebida Item-->
+        <div class="flex gap-2 w-full">
+            <img
+                src="assets/48_592cc44329e2d.jpg"
+                alt="pepsi Lata"
+                class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"
+            />
+
+            <div class="w-full">
+                <p class="font-bold">pepsi Lata</p>
+
+                <div class="flex items-center gap-2 justify-between mt-3">
+                    <p class="font-bold text-lg ">R$6.40</p>
+                    <button 
+                        class="bg-gray-900 px-5 rounded add-to-cart-btn"
+                        data-name="pepsi Lata"
+                        data-price="6.40">
+                        <i class="fa fa-cart-plus text-lg text-white"></i>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+        <!--Fim bebida Item-->
+
+
+       <!--Bebida Item-->
+        <div class="flex gap-2 w-full">
+            <img
+                src="assets/fanta-lata-3-min.jpg"
+                alt="fanta Lata"
+                class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"
+            />
+
+            <div class="w-full">
+                <p class="font-bold">Fanta laranja Lata</p>
+
+                <div class="flex items-center gap-2 justify-between mt-3">
+                    <p class="font-bold text-lg ">R$6.40</p>
+                    <button 
+                        class="bg-gray-900 px-5 rounded add-to-cart-btn"
+                        data-name="fanta Lata"
+                        data-price="6.40">
+                        <i class="fa fa-cart-plus text-lg text-white"></i>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+        <!--Fim bebida Item-->
+
+
+
+
+
+
+                <!--Bebida Item-->
+        <div class="flex gap-2 w-full">
+            <img
+                src="assets/Guarana.png"
+                alt="Guaraná Lata"
+                class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300"
+            />
+
+            <div class="w-full">
+                <p class="font-bold">Guaraná Lata</p>
+
+                <div class="flex items-center gap-2 justify-between mt-3">
+                    <p class="font-bold text-lg ">R$6.00</p>
+                    <button 
+                        class="bg-gray-900 px-5 rounded add-to-cart-btn"
+                        data-name="Guaraná Lata"
+                        data-price="6.00">
+                        <i class="fa fa-cart-plus text-lg text-white"></i>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+        <!--Fim bebida Item-->
+
+        </div>
+        <!--Fim Grid Bebidas-->
+
+    </div>
+    <!--Fim Menu-->
+
+    <!-- Modal Cart-->
+    <div 
+    class="bg-black/60 w-full h-full fixed top-0 left-0 z-[99] items-center justify-center hidden"
+    id="cart-modal"
+    >
+
+        <div class="bg-white p-5 rounded-md min-w-[90%] md:min-w-[600px]">
+            <h2 class="text-center font-bold text-2xl mb-2">Meu Carrinho</h2>
+
+            <div id="cart-items" class="flex justify-between mb-2 flex-col"></div>
+
+            <p class="font-bold">Total: <span id="cart-total">0.00</span></p>
+
+            <p class="font-bold mt-4">Endereço de entrega:</p>
+            <input type="text"
+            placeholder="Digite seu endereço completo..."
+            id="address"
+            class="w-full border-2 p-1 rounded my-1"
+            >
+            <p class="text-red-500 hidden" id="address-warn">Digite seu endereço completo</p>
+
+            <div class="flex items-center justify-between mt-5 w-full">
+                <button id="close-modal-btn">Fechar</button>
+                <button id="checkout-btn" class="bg-green-500 text-white px-4 py-1 rounded">Finalizar Pedido</button>
+            </div>
+
+        </div>
+
+    </div>
+    <!-- Modal Cart-->
+
+    <!--Button Cart Footer-->
+    <footer class="w-full bg-green-500 py-3 fixed bottom-0 z-40 flex items-center justify-center">
+        <button class="flex items-center gap-2 text-white font-bold"
+        id="cart-btn"
+        >
+            (<span id="cart-count">0</span>)
+            Veja meu carrinho
+            <i class="fa fa-cart-plus text-lg text-white"></i>
+        </button>
+    </footer>
+    <!--Fim Button Cart Footer-->
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script src="script.js"></script>
+
+
+</body>
+</html>
